@@ -28,7 +28,7 @@ I’m a BS Computer Science student (5th Semester) at **The Islamia University o
 ## 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,flask,androidstudio,firebase,sqlite,dart,flutter,git,github,vscode" alt="Tech stack icons">
+  <img src="https://skillicons.dev/icons?i=java,py,html,css,flask,androidstudio,firebase,sqlite,dart,flutter,git,github,vscode" alt="Tech stack icons">
 </p>
 
 **Also:** Pinecone, ChromaDB, Sentence Transformers, REST APIs, Retrofit, MS Office, data entry
