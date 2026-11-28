@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Hassan Raza banner" width="100%">
 
-### BS Computer Science Student | Android Developer | Flask and AI Search Builder
+### BS Computer Science Student | Android Developer (Flutter).
 
 <a href="https://www.linkedin.com/in/hassan-raza-1a0b503ab/"><img src="https://img.shields.io/badge/LinkedIn-Hassan%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:hassanrazaswani@gmail.com"><img src="https://img.shields.io/badge/Email-hassanrazaswani%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
