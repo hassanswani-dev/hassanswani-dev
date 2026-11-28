@@ -9,7 +9,7 @@
 <!-- Jab portfolio website online ho jaye to neeche wali line ka comment hata kar apna link likhein -->
 <!-- <a href="https://YOUR-USERNAME.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-0E8A8A?style=for-the-badge" alt="Portfolio"></a> -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0E8A8A&center=true&vCenter=true&width=620&lines=Building+Android+apps+with+Java;Creating+AI+search+with+Flask+%26+Pinecone;Open+to+internships+and+entry-level+roles" alt="Typing intro">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0E8A8A&center=true&vCenter=true&width=620&lines=Building+Android+apps+with+Flutter;Open+to+internships+and+entry-level+roles" alt="Typing intro">
 
 </div>
 
