@@ -37,9 +37,9 @@ I’m a BS Computer Science student (5th Semester) at **The Islamia University o
 
 | Project | What it does | Tech |
 |---|---|---|
-| **[Smart AI Notes Search](https://github.com/YOUR-GITHUB-USERNAME/smart-ai-notes-search)** | Android app that finds notes by meaning, not just exact words | Java, Flask, Pinecone, Retrofit |
-| **[Semantic Article Search Engine](https://github.com/YOUR-GITHUB-USERNAME/semantic-article-search)** | Full-stack search website with a dark-themed frontend | Flask, Pinecone, HTML, CSS, JavaScript |
-| **[ShopApp](https://github.com/YOUR-GITHUB-USERNAME/shopapp)** | E-commerce Android app with login, MVVM and Material Design 3 | Java, Firebase Auth, Retrofit |
+| **[Smart AI Notes Search](https://github.com/hassanswani-dev/smart-ai-notes-search)** | Android app that finds notes by meaning, not just exact words | Java, Flask, Pinecone, Retrofit |
+| **[Semantic Article Search Engine](https://github.com/hassanswani-dev/semantic-article-search)** | Full-stack search website with a dark-themed frontend | Flask, Pinecone, HTML, CSS, JavaScript |
+| **[ShopApp](https://github.com/hassanswani-dev/shopapp)** | E-commerce Android app with login, MVVM and Material Design 3 | Java, Firebase Auth, Retrofit |
 
 ## 📊 GitHub stats
 
@@ -52,5 +52,6 @@ I’m a BS Computer Science student (5th Semester) at **The Islamia University o
 
 - LinkedIn: [hassan-raza-1a0b503ab](https://www.linkedin.com/in/hassan-raza-1a0b503ab/)
 - Email: hassanrazaswani@gmail.com
+- webiste:https://hassan-raza-swani-portfolio.netlify.app/
 
 <div align="center"><sub>Thanks for visiting my profile!</sub></div>
